@@ -1,4 +1,4 @@
-# Drip4Masemola 🚗💦
+# Drip4Masemola 
 
 ## Overview
 Drip4Masemola is a community-based mobile car wash booking application inspired by a real need in my home village in Limpopo.  
