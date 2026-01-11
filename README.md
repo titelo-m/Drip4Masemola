@@ -35,6 +35,15 @@ Backend functionality (authentication, database, and booking persistence) will b
 - Database for bookings and cars
 - Admin dashboard for managing bookings
 
+## 🚀 Live Demo
+Try the app on your mobile device:
+1. Install [Expo Go](https://expo.dev/client)
+2. Scan the QR code below:
+
+![QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://expo.dev/accounts/titelo-m/projects/Drip4Masemola/updates/71394fd0-22b2-441b-9052-628f80d94e2d?channel=main)
+
+**Direct Link:** [Open in Expo Go](https://expo.dev/accounts/titelo-m/projects/Drip4Masemola/updates/71394fd0-22b2-441b-9052-628f80d94e2d)
+
 ## Author
 Titelo Maleka  
 Computer Science Student | Aspiring Mobile Developer
