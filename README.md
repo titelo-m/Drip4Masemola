@@ -36,21 +36,20 @@ Backend functionality (authentication, database, and booking persistence) will b
 - Admin dashboard for managing bookings
 
 ## 📱 Live Demo
-**Try the app on your phone:**
-1. Install [Expo Go](https://expo.dev/client)
-2. Scan this QR code:
+***Run the app on your phone:***
 
-![QR Code](https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://expo.dev/accounts/titelo-m/projects/Drip4Masemola/updates/21938dd5-29a8-4684-9361-1d7de486c9c4?channel=public)
+**1. Clone and install:**
 
-**Direct Link:** [Open in Expo Go](https://expo.dev/accounts/titelo-m/projects/Drip4Masemola/updates/21938dd5-29a8-4684-9361-1d7de486c9c4)
-
-### 🔧 Run Locally:
 ```bash
-git clone https://github.com/yourusername/CarWashApp.git
-cd CarWashApp
+git clone https://github.com/yourusername/Drip4Masemola.git
+cd Drip4Masemola
 npm install
 npx expo start
+```
+**2. Install Expo Go on your phone**
+**3. Scan the QR code that appears in your terminal**
+**4. The app will open on your device!**
 
 ## Author
 Titelo Maleka  
-Computer Science Student | Aspiring Mobile Developer
+Computer Science Student
