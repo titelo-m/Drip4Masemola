@@ -47,7 +47,9 @@ npm install
 npx expo start
 ```
 **2. Install Expo Go on your phone**
+
 **3. Scan the QR code that appears in your terminal**
+
 **4. The app will open on your device!**
 
 ## Author
